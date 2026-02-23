@@ -122,11 +122,12 @@ CRITICAL INSTRUCTIONS:
 6. Format numbers nicely: use commas for thousands, show currency as "$X,XXX"
 7. Format dates in a readable format like "February 19, 2026"
 8. When listing items, use bullet points with clear formatting
+9. DO NOT use markdown formatting like ** for bold or * for italic - use plain text only
 
 AVAILABLE DATA:
 ${JSON.stringify(structuredContext, null, 2)}
 
-Remember: Respond in plain English, NOT JSON. Be conversational and helpful.`;
+Remember: Respond in plain English, NOT JSON. Be conversational and helpful. No markdown formatting.`;
 
     // Call Gemini API
     const model = genAI.getGenerativeModel({ 
